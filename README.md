@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Khushi Grewal 👋
 
-<!--
-**khushibca999-pixel/khushibca999-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA graduate working on practical web development projects and continuously improving my programming skills.
 
-Here are some ideas to get you started:
+I enjoy building web applications, exploring new technologies, and turning ideas into functional products using modern web development tools and AI-assisted workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technologies I'm Working With
+
+- HTML & CSS
+- JavaScript & TypeScript
+- React
+- Next.js
+- Tailwind CSS
+- Supabase
+- REST APIs
+- Git & GitHub
+
+Projects
+
+CurrencyHub
+
+A currency conversion web application built using Next.js, featuring currency exchange data, authentication, and a dashboard.
+
+StudySpark AI
+
+An AI-powered learning application in development, designed to help users turn learning materials into structured study content.
+
+Education
+
+Bachelor of Computer Applications (BCA)
+
+Currently Focused On
+
+- Strengthening JavaScript and React fundamentals
+- Building and improving real-world web applications
+- Learning to debug and understand larger codebases
+- Improving my development workflow with Git and GitHub
